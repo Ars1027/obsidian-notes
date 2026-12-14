@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>筛选练习 · JavaScript</title>
+  <link rel="stylesheet" href="filter.css">
+  <script defer src="projects.js"></script>
+  <script defer src="filter.js"></script>
+</head>
+<body>
+  <main>
+    <header><b>JS　/　02</b>表单与事件</header>
+    <h1>筛选作品</h1>
+    <form>
+      <label>关键词
+        <input type="search" name="q" placeholder="输入标题或技术标签">
+      </label>
+      <label>类别
+        <select name="type">
+          <option>全部</option>
+          <option>网页</option>
+          <option>笔记</option>
+        </select>
+      </label>
+      <button type="submit">筛选</button>
+      <button type="button" id="clear">重置</button>
+    </form>
+    <p id="count" role="status"></p>
+    <ul id="results"></ul>
+  </main>
+</body>
+</html>

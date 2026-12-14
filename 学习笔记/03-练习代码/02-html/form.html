@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>表单实验 · HTML</title>
+</head>
+<body>
+  <main>
+    <h1>作品检索条件</h1>
+    <p>提交后看地址栏的问号后面。这一页只演示浏览器怎样拼出查询参数。</p>
+    <form action="form.html" method="get">
+      <p>
+        <label for="keyword">关键词</label>
+        <input id="keyword" name="q" required maxlength="30" placeholder="例如 CSS">
+      </p>
+      <p>
+        <label for="category">类别</label>
+        <select id="category" name="type">
+          <option value="all">全部</option>
+          <option value="web">网页</option>
+          <option value="note">笔记</option>
+        </select>
+      </p>
+      <button type="submit">提交条件</button>
+      <button type="reset">重置输入</button>
+    </form>
+    <p><a href="structure.html">返回实验记录簿</a></p>
+  </main>
+</body>
+</html>

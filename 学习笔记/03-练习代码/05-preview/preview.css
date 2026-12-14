@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f3f6f9;
+  color: #172f49;
+  font: 16px/1.6 "Microsoft YaHei", sans-serif;
+}
+main { max-width: 520px; margin: auto; padding: 28px 20px; }
+h1 { font-size: 26px; margin: 0 0 18px; }
+label { display: block; }
+input, button {
+  font: inherit;
+  color: inherit;
+  background: white;
+  padding: 8px 14px;
+  border: 1px solid #9baebe;
+  border-radius: 6px;
+}
+input { width: 100%; margin: 6px 0 18px; }
+button { cursor: pointer; }
+button[type="submit"] { background: #116752; color: white; margin-right: 6px; }
+h2 { font-size: 16px; margin: 26px 0 8px; }
+#output {
+  background: #dfefe9;
+  border-left: 4px solid #116752;
+  padding: 16px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}

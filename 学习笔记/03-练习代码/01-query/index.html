@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>员工查询实验</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="query.css">
+  <script defer src="query.js"></script>
+</head>
+<body>
+  <main>
+    <header><b>WEB LAB　/　01</b>本地模拟数据</header>
+    <h1>员工查询</h1>
+    <form>
+      <label for="name">姓名</label>
+      <input id="name" name="name" placeholder="试试输入“林”，留空查全部">
+      <button type="submit">查询</button>
+    </form>
+    <p id="status" role="status">等待查询</p>
+    <table>
+      <thead><tr><th>工号</th><th>姓名</th><th>部门</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <section>
+      <h2>请求</h2>
+      <code id="request"></code>
+      <h2>响应</h2>
+      <pre id="response"></pre>
+    </section>
+  </main>
+</body>
+</html>

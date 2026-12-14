@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一句话介绍 · 表单练习</title>
+  <link rel="stylesheet" href="preview.css">
+  <script defer src="preview.js"></script>
+</head>
+<body>
+  <main>
+    <h1>一句话介绍</h1>
+    <form autocomplete="off">
+      <label for="nickname">昵称</label>
+      <input id="nickname" maxlength="20" placeholder="例如 小林" required>
+      <label for="topic">最近在学什么</label>
+      <input id="topic" maxlength="50" placeholder="例如 CSS 布局" required>
+      <button type="submit">预览</button>
+      <button type="reset">清空</button>
+    </form>
+    <h2>预览结果</h2>
+    <p id="output" role="status">填写两项后点击预览。</p>
+  </main>
+</body>
+</html>

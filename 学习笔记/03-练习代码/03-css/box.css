@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font: 16px/1.6 "Microsoft YaHei", sans-serif;
+  color: #17324b;
+  background: #f5f7fa;
+}
+main { max-width: 520px; margin: auto; padding: 24px 16px; }
+small { font-weight: bold; color: #126856; }
+h1 { font-size: 24px; margin: 8px 0; }
+.ruler {
+  width: 240px;
+  padding: 14px 0;
+  position: relative;
+}
+.ruler::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 240px;
+  border-left: 2px dashed #c54129;
+}
+.sample {
+  width: 240px;
+  padding: 16px;
+  border: 2px solid #17324b;
+  background: #ffd7a2;
+}
+strong { display: block; background: #b2deee; line-height: 44px; text-align: center; }
+.content { box-sizing: content-box; margin-bottom: 18px; }
+.border { box-sizing: border-box; }
