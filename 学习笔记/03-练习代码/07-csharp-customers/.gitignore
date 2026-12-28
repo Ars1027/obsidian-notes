@@ -1,0 +1,4 @@
+bin/
+obj/
+customers.json
+customers.json.tmp
